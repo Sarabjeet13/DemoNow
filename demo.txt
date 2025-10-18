@@ -1,0 +1,11 @@
+public class Login extends HttpServlet{
+
+
+Connect conn = DriverManager.getConnection("org.postgres.Driver", user , pass){
+
+String sql = "Insert into user (id, name , age) values (11, Sarabjeet, 23)"
+
+}
+
+
+}
